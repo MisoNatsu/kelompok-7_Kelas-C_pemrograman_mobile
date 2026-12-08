@@ -1,26 +1,39 @@
 # kelompok-7_Kelas-C_pemrograman_mobile
-Kelompok 7 Kelas C matkul Pemrograman Mobile
+
+Repository Kelompok 7 Kelas C untuk mata kuliah Pemrograman Mobile.
 
 ## Anggota Kelompok
--> Raya Definza Nur - D121241024
 
--> Isyraq Awwal Uthorid - D121241075
+1. **Raya Definza Nur** – D121241024
+2. **Isyraq Awwal Uthorid** – D121241075
+3. **Ahmad Naufaldy Hasan** – D121241045
 
--> Ahmad Naufaldy Hasan - D121241045
+## Isi Repository
 
-## Projek Akhir: Pustakaku
+Repository ini berisi kumpulan tugas mata kuliah Pemrograman Mobile yang dikerjakan oleh setiap anggota kelompok.
 
-Aplikasi mobile Flutter untuk mencari, membaca, menyimpan, dan mengulas buku dari Open Library API,
-dengan Firebase (Authentication, Cloud Firestore, Cloud Messaging) dan Riverpod. Buku domain publik
-bisa dibaca gratis langsung di aplikasi, **Pustaka AI** (Gemini) menemani diskusi buku, ada
-**target baca harian dan streak**, Rak Saya bergaya rak kayu 3D, bahasa Indonesia/Inggris, dan
-admin punya Panel Admin untuk statistik, moderasi ulasan, kurasi beranda, dan pengumuman.
+### Struktur Folder
 
-- **Unduh APK (Android 7.0 ke atas):** [pustakaku-v1.4.0.apk](https://github.com/MisoNatsu/kelompok-7_Kelas-C_pemrograman_mobile/releases/download/pustakaku-v1.4.0/pustakaku-v1.4.0.apk) · [halaman Release](https://github.com/MisoNatsu/kelompok-7_Kelas-C_pemrograman_mobile/releases/tag/pustakaku-v1.4.0)
-- **Source code:** folder [`Pustakaku/`](Pustakaku)
-- **Penjelasan lengkap dan cara menjalankan:** [`Pustakaku/README.md`](Pustakaku/README.md)
+```text
+kelompok-7_Kelas-C_pemrograman_mobile/
+├── Tugas 1 dan Tugas 2/
+│   ├── D121241024/
+│   ├── D121241075/
+│   └── D121241045/
+└── README.md
+```
 
-## Isi Repo
+### Daftar Anggota dan Folder Tugas
 
-- `Pustakaku/` – Projek Akhir kelompok
-- `Tugas/<NIM>/` – tugas tiap anggota
+| NIM | Nama | Folder |
+|---|---|---|
+| D121241024 | Raya Definza Nur | `D121241024/` |
+| D121241075 | Isyraq Awwal Uthorid | `D121241075/` |
+| D121241045 | Ahmad Naufaldy Hasan | `D121241045/` |
+
+Setiap folder anggota digunakan untuk menyimpan file dan dokumentasi tugas masing-masing.
+
+---
+
+**Kelompok 7 – Kelas C**  
+Mata Kuliah Pemrograman Mobile
